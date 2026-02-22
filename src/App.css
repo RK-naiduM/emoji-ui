@@ -1,0 +1,72 @@
+.app {
+  display: flex;
+  height: 100vh;
+  font-family: "Poppins", sans-serif;
+  background: linear-gradient(to right, #fdfbfb, #ebedee);
+}
+
+/* LEFT PANEL (minions) */
+.left-panel {
+  flex: 1;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background: linear-gradient(145deg, #ffeb3b, #fff176);
+  overflow: hidden;
+  position: relative;
+}
+
+.minion-container {
+  position: relative;
+  display: flex;
+  align-items: flex-end;
+  justify-content: center;
+  gap: 40px;
+  height: 100%;
+}
+
+.minion {
+  width: 240px;
+  height: auto;
+  object-fit: contain;
+  animation: bounce 3s ease-in-out infinite;
+}
+
+/* Animation for minions */
+@keyframes bounce {
+  0%, 100% {
+    transform: translateY(0) rotate(0deg);
+  }
+  50% {
+    transform: translateY(-20px) rotate(2deg);
+  }
+}
+
+/* Add some variety */
+.minion-2 {
+  animation-delay: 0.8s;
+  width: 220px;
+}
+
+/* RIGHT PANEL (form) */
+.right-panel {
+  flex: 1;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background: #ffffff;
+  box-shadow: -6px 0 20px rgba(0, 0, 0, 0.05);
+}
+
+.login-wrap {
+  width: 100%;
+  max-width: 360px;
+  padding: 40px;
+  text-align: center;
+}
+
+.login-btn {
+  background-color: #ffcc00;
+  color: #333;
+  font-weight: 600;
+}

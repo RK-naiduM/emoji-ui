@@ -1,0 +1,54 @@
+.form {
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+  padding: 10px 4px 0;
+}
+.input {
+  padding: 12px 14px;
+  border-radius: 8px;
+  border: 1px solid #ddd;
+  font-size: 15px;
+  outline: none;
+}
+.input:focus {
+  border-color: #ffcc00;
+  box-shadow: 0 0 8px rgba(255, 204, 0, 0.4);
+}
+.password-row {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+.show-btn {
+  border: none;
+  background: transparent;
+  cursor: pointer;
+  font-size: 20px;
+}
+.login-btn {
+  padding: 12px;
+  border-radius: 8px;
+  border: none;
+  background: #ffcc00;
+  color: #333;
+  font-weight: 600;
+  cursor: pointer;
+  margin-top: 10px;
+}
+.login-btn:hover {
+  background: #ffdb4d;
+}
+.subtitle {
+  color: #777;
+  margin-bottom: 20px;
+}
+@keyframes shakeAnim {
+  0% { transform: translateX(0); }
+  20% { transform: translateX(-8px); }
+  40% { transform: translateX(8px); }
+  60% { transform: translateX(-6px); }
+  80% { transform: translateX(4px); }
+  100% { transform: translateX(0); }
+}
+.shake { animation: shakeAnim 0.6s ease; }
